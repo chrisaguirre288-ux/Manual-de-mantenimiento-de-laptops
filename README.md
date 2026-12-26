@@ -8,7 +8,7 @@ Guía técnica de diagnóstico, mantenimiento preventivo y optimización de equi
 
 
 # diagnóstico inicial
-1. Identificar las características
+**1. Identificar las características**
 
 Presiona Win + R, escribe: msinfo32
 
@@ -28,5 +28,23 @@ identificar estos datos:
 - Disco: tipo de almacenamiento y actividad.
 - Wi-Fi: estado de conexión.
 
-¿Qué se debe considerar normal?
-<img width="650" height="265" alt="image" src="https://github.com/user-attachments/assets/a79e73bf-ff31-4e0e-a959-13880e3b0fab" />
+¿Qué debes considerar normal?
+
+Elemento:                 Situación esperada:
+CPU en reposo             Generalmente 1–15%
+RAM en reposo             Depende de la capacidad y programas
+Disco en reposo           Actividad generalmente baja
+Temperatura               Depende del procesador y carga
+Windows                   Sin errores críticos recurrentes
+
+**2. Preguntar al propietario**
+- ¿La laptop está lenta?
+- ¿Tarda mucho en encender?
+- ¿Se calienta demasiado?
+- ¿Se descarga rápidamente?
+- ¿Se congela o presenta errores?
+- ¿Tiene problemas de Wi-Fi, audio o Bluetooth?
+- ¿Hay archivos importantes que deban conservarse?
+
+
+# PASO 1. Limpieza física externa
